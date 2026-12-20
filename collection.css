@@ -48,7 +48,6 @@ body .modal-bg{z-index:100}
 body :is(.card-frame,.cmodal-card) .card-banner{padding-left:15%;padding-right:9%}
 body :is(.card-frame,.cmodal-card) .card-name{letter-spacing:0;font-size:8.6cqw}
 body :is(.card-frame,.cmodal-card) .card-desc-area{padding:19% 2% 2%;word-break:normal}
-body .card-art img{filter:brightness(1.15)}
+
 body .card-banner:before{background:linear-gradient(100deg,#a34e1166,transparent 24% 80%,#a34e1166)}
 @media(max-width:850px){aside button[data-key=cost]{min-width:10%}aside button[data-key=rarity]{min-width:22%}aside fieldset{display:grid;grid-template-columns:repeat(3,1fr)}aside fieldset:last-child{grid-template-columns:repeat(5,1fr)}aside legend{width:100%;float:none;font-size:13px;padding:2px 6px}}
-
