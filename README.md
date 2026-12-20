@@ -52,11 +52,20 @@
 
 ---
 
+## Steam 창작마당 배포 버전
+
+| 게임 브랜치 | 솔도로스 | 게임 버전 | 설치 파일 |
+|---|---|---|---|
+| 정식 | v1.3.0 | v0.111.1 | [Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3749128520) |
+| 공개 베타 | v1.3.1 | v0.115.0 | [soldoros-v1.3.1.zip](https://github.com/Cardio0/STS2-The-First-Blade-Master-Soldoros-MOD/releases/download/v1.3.1/soldoros-v1.3.1.zip) |
+
+두 버전 모두 BaseLib v3.4.10 이상이 필요합니다. 창작마당을 구독하면 게임 브랜치에 맞는 버전이 설치됩니다. 수동 설치 시 중복 설치를 피하고 해당 브랜치의 배포 ZIP을 사용하세요. 저장소의 모드 소스는 v1.2.9 기준입니다.
+
 ## 설치 방법
 
 1. `Slay the Spire 2` 로컬 폴더를 열고, `mods/` 폴더가 없으면 생성합니다.
 2. **(최신 버전/필수)** [BaseLib](https://github.com/Alchyr/BaseLib-StS2/releases) 를 다운로드하여 `mods/` 폴더에 압축 해제합니다.
-3. 솔도로스 최신 릴리즈를 다운로드하여 `mods/` 폴더에 압축 해제합니다.
+3. 게임 브랜치에 맞는 솔도로스 배포 ZIP을 다운로드하여 `mods/` 폴더에 압축 해제합니다.
 4. 게임을 실행하고 모드 선택 화면에서 **The First Blade Master Soldoros** 를 활성화합니다.
 5. 즐기세요!
 
