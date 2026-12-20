@@ -63,3 +63,4 @@ document.addEventListener('keydown',e=>{
 })
 window.addEventListener('resize',fitCards)
 draw()
+document.fonts.ready.then(fitCards)
